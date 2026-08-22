@@ -1,0 +1,94 @@
+{
+  "name": "mysnevise",
+  "version": "1.0.0",
+  "description": "MYsNevise — rich RTL-friendly HTML editor React component (toolbar, themes, export).",
+  "author": "Mahdi Yousefpour <m.usefpour@gmail.com>",
+  "keywords": [
+    "react",
+    "html-editor",
+    "wysiwyg",
+    "rtl",
+    "persian",
+    "jalali",
+    "mysnevise",
+    "editor"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.abriment.com/mys-component/mys-html-editor-vitejs.git"
+  },
+  "bugs": {
+    "url": "https://gitlab.abriment.com/mys-component/mys-html-editor-vitejs/-/issues"
+  },
+  "homepage": "https://www.npmjs.com/package/mysnevise",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "main": "./dist/mysnevise.cjs",
+  "module": "./dist/mysnevise.js",
+  "types": "./dist/src/index.d.ts",
+  "style": "./dist/mysnevise.css",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/src/index.d.ts",
+        "default": "./dist/mysnevise.js"
+      },
+      "require": {
+        "types": "./dist/src/index.d.ts",
+        "default": "./dist/mysnevise.cjs"
+      }
+    },
+    "./style.css": "./dist/mysnevise.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.fa.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:lib": "tsc -b && cross-env BUILD_LIB=1 vite build",
+    "prepublishOnly": "npm run build:lib",
+    "pack:check": "npm run build:lib && npm pack --dry-run",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "dependencies": {
+    "emojibase": "^17.0.0",
+    "emojibase-data": "^17.0.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.14.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.12.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.2.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.5.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.2",
+    "vite": "^8.0.10",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}

@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+:root {
+  --text: #3d5c56;
+  --text-h: #0f2e2a;
+  --bg: #f4f9f7;
+  --border: #b8d4cd;
+  --code-bg: #e4f2ee;
+  --accent: #0d9488;
+  --accent-bg: rgba(13, 148, 136, 0.12);
+  --accent-border: rgba(13, 148, 136, 0.45);
+  --gold: #b8973a;
+  --gold-soft: rgba(184, 151, 58, 0.18);
+  --social-bg: rgba(228, 242, 238, 0.6);
+  --shadow:
+    rgba(15, 46, 42, 0.08) 0 12px 28px -6px,
+    rgba(13, 148, 136, 0.08) 0 4px 12px -2px;
+
+  --sans: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
+  --heading: 'Cormorant Garamond', 'Vazirmatn', Georgia, serif;
+  --mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(45, 212, 191, 0.18), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(184, 151, 58, 0.08), transparent),
+    linear-gradient(165deg, #f7fcfa 0%, #eef6f3 45%, #f4f9f7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 0,
+      transparent calc(50% - 1px),
+      rgba(184, 151, 58, 0.12) calc(50% - 1px),
+      rgba(184, 151, 58, 0.12) calc(50% + 1px),
+      transparent calc(50% + 1px)
+    ),
+    var(--bg);
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
